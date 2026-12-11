@@ -1,0 +1,7 @@
+# Derlenmis dosyalar
+*.exe
+*.o
+
+# Dev-C++ dosyalari
+*.layout
+Makefile.win
